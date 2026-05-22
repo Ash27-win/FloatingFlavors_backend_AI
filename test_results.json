@@ -1,0 +1,486 @@
+[
+  {
+    "question": "Hello",
+    "intent": "GREETING",
+    "response": {
+      "response": "Hello! Welcome to Floating Flavors. How can I help you today?",
+      "intent": "GREETING",
+      "timestamp": "2026-01-14T13:08:11.331118"
+    },
+    "success": true
+  },
+  {
+    "question": "Hi there",
+    "intent": "GREETING",
+    "response": {
+      "response": "Hello! Welcome to Floating Flavors. How can I help you today?",
+      "intent": "GREETING",
+      "timestamp": "2026-01-14T13:08:11.336016"
+    },
+    "success": true
+  },
+  {
+    "question": "Good morning",
+    "intent": "GREETING",
+    "response": {
+      "response": "Hello! Welcome to Floating Flavors. How can I help you today?",
+      "intent": "GREETING",
+      "timestamp": "2026-01-14T13:08:11.337045"
+    },
+    "success": true
+  },
+  {
+    "question": "What chicken dishes do you have?",
+    "intent": "MENU_SEARCH",
+    "response": {
+      "response": "Found 2 menu items matching your search.",
+      "intent": "MENU_SEARCH",
+      "menu_items": [
+        {
+          "name": "Chicken Biryani",
+          "description": "Aromatic basmati rice with tender chicken",
+          "price": 250,
+          "image_url": "chicken_biryani.jpg"
+        },
+        {
+          "name": "Chicken Tikka",
+          "description": "Marinated grilled chicken skewers",
+          "price": 180,
+          "image_url": "chicken_tikka.jpg"
+        }
+      ],
+      "timestamp": "2026-01-14T13:08:13.390251"
+    },
+    "success": true
+  },
+  {
+    "question": "Show me biryani options",
+    "intent": "MENU_SEARCH",
+    "response": {
+      "response": "Found 1 menu items matching your search.",
+      "intent": "MENU_SEARCH",
+      "menu_items": [
+        {
+          "name": "Chicken Biryani",
+          "description": "Aromatic basmati rice with tender chicken",
+          "price": 250,
+          "image_url": "chicken_biryani.jpg"
+        }
+      ],
+      "timestamp": "2026-01-14T13:08:15.422211"
+    },
+    "success": true
+  },
+  {
+    "question": "Do you have paneer dishes?",
+    "intent": "MENU_SEARCH",
+    "response": {
+      "response": "Found 1 menu items matching your search.",
+      "intent": "MENU_SEARCH",
+      "menu_items": [
+        {
+          "name": "Paneer Butter Masala",
+          "description": "Creamy tomato curry with paneer cubes",
+          "price": 220,
+          "image_url": "paneer_butter_masala.jpg"
+        }
+      ],
+      "timestamp": "2026-01-14T13:08:17.461550"
+    },
+    "success": true
+  },
+  {
+    "question": "What's on your menu?",
+    "intent": "MENU_SEARCH",
+    "response": {
+      "response": "Found 2 menu items matching your search.",
+      "intent": "MENU_SEARCH",
+      "menu_items": [
+        {
+          "name": "Chicken Biryani",
+          "description": "Aromatic basmati rice with tender chicken",
+          "price": 250,
+          "image_url": "chicken_biryani.jpg"
+        },
+        {
+          "name": "Chicken Tikka",
+          "description": "Marinated grilled chicken skewers",
+          "price": 180,
+          "image_url": "chicken_tikka.jpg"
+        }
+      ],
+      "timestamp": "2026-01-14T13:08:19.487124"
+    },
+    "success": true
+  },
+  {
+    "question": "Where is my order?",
+    "intent": "TRACKING",
+    "response": {
+      "response": "Your order ORD002 is currently OUT_FOR_DELIVERY and is 3.1 km away.",
+      "intent": "TRACKING",
+      "order_status": {
+        "order_id": "ORD002",
+        "status": "OUT_FOR_DELIVERY",
+        "distance": 3.1,
+        "estimated_delivery": "15-20 minutes"
+      },
+      "timestamp": "2026-01-14T13:08:19.487124"
+    },
+    "success": true
+  },
+  {
+    "question": "Track my delivery",
+    "intent": "TRACKING",
+    "response": {
+      "response": "Your order ORD002 is currently OUT_FOR_DELIVERY and is 3.1 km away.",
+      "intent": "TRACKING",
+      "order_status": {
+        "order_id": "ORD002",
+        "status": "OUT_FOR_DELIVERY",
+        "distance": 3.1,
+        "estimated_delivery": "15-20 minutes"
+      },
+      "timestamp": "2026-01-14T13:08:19.489131"
+    },
+    "success": true
+  },
+  {
+    "question": "What's the status of order ORD001?",
+    "intent": "TRACKING",
+    "response": {
+      "response": "Your order ORD002 is currently OUT_FOR_DELIVERY and is 3.1 km away.",
+      "intent": "TRACKING",
+      "order_status": {
+        "order_id": "ORD002",
+        "status": "OUT_FOR_DELIVERY",
+        "distance": 3.1,
+        "estimated_delivery": "15-20 minutes"
+      },
+      "timestamp": "2026-01-14T13:08:19.489131"
+    },
+    "success": true
+  },
+  {
+    "question": "Show my order history",
+    "intent": "ORDER_HISTORY",
+    "response": {
+      "response": "You have 2 recent orders.",
+      "intent": "ORDER_HISTORY",
+      "orders": [
+        {
+          "id": "ORD001",
+          "status": "DELIVERED",
+          "distance": 5.2,
+          "amount": 1200,
+          "created_at": "2026-01-10"
+        },
+        {
+          "id": "ORD002",
+          "status": "OUT_FOR_DELIVERY",
+          "distance": 3.1,
+          "amount": 890,
+          "created_at": "2026-01-12"
+        }
+      ],
+      "timestamp": "2026-01-14T13:08:21.507931"
+    },
+    "success": true
+  },
+  {
+    "question": "What did I order last time?",
+    "intent": "ORDER",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "ORDER",
+      "source": "knowledge_base",
+      "confidence": -0.0028815269470214844,
+      "timestamp": "2026-01-14T13:08:22.060684"
+    },
+    "success": true
+  },
+  {
+    "question": "My previous orders",
+    "intent": "ORDER",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "ORDER",
+      "source": "knowledge_base",
+      "confidence": 0.13034915924072266,
+      "timestamp": "2026-01-14T13:08:22.157079"
+    },
+    "success": true
+  },
+  {
+    "question": "My event bookings",
+    "intent": "EVENT",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "EVENT",
+      "source": "knowledge_base",
+      "confidence": 0.3138929605484009,
+      "timestamp": "2026-01-14T13:08:22.196728"
+    },
+    "success": true
+  },
+  {
+    "question": "Show my party bookings",
+    "intent": "EVENT",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "EVENT",
+      "source": "knowledge_base",
+      "confidence": 0.15681910514831543,
+      "timestamp": "2026-01-14T13:08:22.227296"
+    },
+    "success": true
+  },
+  {
+    "question": "What events have I booked?",
+    "intent": "EVENT",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "EVENT",
+      "source": "knowledge_base",
+      "confidence": 0.15317267179489136,
+      "timestamp": "2026-01-14T13:08:22.269013"
+    },
+    "success": true
+  },
+  {
+    "question": "My corporate bookings",
+    "intent": "CORPORATE_HISTORY",
+    "response": {
+      "response": "You have 1 corporate bookings.",
+      "intent": "CORPORATE_HISTORY",
+      "corporate_bookings": [
+        {
+          "booking_id": "CORP001",
+          "company_name": "Tech Corp",
+          "employee_count": 50,
+          "contract_duration": "6 months",
+          "service_frequency": "Weekly",
+          "status": "PENDING"
+        }
+      ],
+      "timestamp": "2026-01-14T13:08:24.298411"
+    },
+    "success": true
+  },
+  {
+    "question": "Company catering history",
+    "intent": "CORPORATE",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "CORPORATE",
+      "source": "knowledge_base",
+      "confidence": 0.27675706148147583,
+      "timestamp": "2026-01-14T13:08:24.352802"
+    },
+    "success": true
+  },
+  {
+    "question": "Business orders",
+    "intent": "ORDER",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "ORDER",
+      "source": "knowledge_base",
+      "confidence": 0.20948481559753418,
+      "timestamp": "2026-01-14T13:08:24.414258"
+    },
+    "success": true
+  },
+  {
+    "question": "How do I pay?",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": -0.08038878440856934,
+      "timestamp": "2026-01-14T13:08:24.452224"
+    },
+    "success": true
+  },
+  {
+    "question": "Payment methods",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "Floating Flavors supports UPI intent payments such as Google Pay, PhonePe, and Paytm.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": 0.7761876583099365,
+      "timestamp": "2026-01-14T13:08:24.484895"
+    },
+    "success": true
+  },
+  {
+    "question": "Can I pay online?",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": 0.18291521072387695,
+      "timestamp": "2026-01-14T13:08:24.518615"
+    },
+    "success": true
+  },
+  {
+    "question": "Delivery time",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": 0.36824607849121094,
+      "timestamp": "2026-01-14T13:08:24.549738"
+    },
+    "success": true
+  },
+  {
+    "question": "How long does delivery take?",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": 0.17929011583328247,
+      "timestamp": "2026-01-14T13:08:24.585613"
+    },
+    "success": true
+  },
+  {
+    "question": "Delivery charges",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": 0.13684862852096558,
+      "timestamp": "2026-01-14T13:08:24.616358"
+    },
+    "success": true
+  },
+  {
+    "question": "I need help",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": -0.5679082870483398,
+      "timestamp": "2026-01-14T13:08:24.657426"
+    },
+    "success": true
+  },
+  {
+    "question": "Customer support",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": -0.21802258491516113,
+      "timestamp": "2026-01-14T13:08:24.704514"
+    },
+    "success": true
+  },
+  {
+    "question": "Contact information",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": -0.4082670211791992,
+      "timestamp": "2026-01-14T13:08:24.743568"
+    },
+    "success": true
+  },
+  {
+    "question": "What's the weather like?",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": -0.5781916379928589,
+      "timestamp": "2026-01-14T13:08:24.783753"
+    },
+    "success": true
+  },
+  {
+    "question": "Tell me a joke",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": -0.6877553462982178,
+      "timestamp": "2026-01-14T13:08:24.825945"
+    },
+    "success": true
+  },
+  {
+    "question": "How do I bake a cake?",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": -0.4385637044906616,
+      "timestamp": "2026-01-14T13:08:24.864554"
+    },
+    "success": true
+  },
+  {
+    "question": "Order pizza",
+    "intent": "MENU_SEARCH",
+    "response": {
+      "response": "Found 2 menu items matching your search.",
+      "intent": "MENU_SEARCH",
+      "menu_items": [
+        {
+          "name": "Chicken Biryani",
+          "description": "Aromatic basmati rice with tender chicken",
+          "price": 250,
+          "image_url": "chicken_biryani.jpg"
+        },
+        {
+          "name": "Chicken Tikka",
+          "description": "Marinated grilled chicken skewers",
+          "price": 180,
+          "image_url": "chicken_tikka.jpg"
+        }
+      ],
+      "timestamp": "2026-01-14T13:08:26.890039"
+    },
+    "success": true
+  },
+  {
+    "question": "Book a flight",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": -0.3807711601257324,
+      "timestamp": "2026-01-14T13:08:26.910346"
+    },
+    "success": true
+  },
+  {
+    "question": "What's your favorite color?",
+    "intent": "UNKNOWN",
+    "response": {
+      "response": "I can answer only Floating Flavors related questions. Please ask about orders, menu, booking, payment, or tracking.",
+      "intent": "UNKNOWN",
+      "source": "knowledge_base",
+      "confidence": -0.6849806308746338,
+      "timestamp": "2026-01-14T13:08:26.935630"
+    },
+    "success": true
+  }
+]
